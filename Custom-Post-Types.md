@@ -1,7 +1,5 @@
 Creating custom post types with OmniBuilder is easy. All you need to do in order to create one is to use and create a instance of OmniBuilder\Custom_Post_Type class which is provided by the OmniBuilder.
 
-	<?php
-
 	use OmniBuilder\Custom_Post_Type;
 
 	$project = new Custom_Post_Type( 'project' );
