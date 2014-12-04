@@ -1,5 +1,5 @@
 Welcome to the OmniBuilder wiki!
 
-## Setup
+### Setup
 
-## Usage
+### Usage
