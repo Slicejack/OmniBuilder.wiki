@@ -24,7 +24,7 @@ Next you will need to create a PHP file which you will use to include the builde
 
 	define('OMNI_BUILDER_URI', get_template_directory_uri() . '/inc/builder');
 
-	require 'builder/Omni_Builder.php';
+	require 'builder/Builder.php';
 
 Great. Now we need a place in which we will create custom post types and custom meta boxes. For that purpose you will create post-types.php file which you will need to include in the builder.php file.
 
