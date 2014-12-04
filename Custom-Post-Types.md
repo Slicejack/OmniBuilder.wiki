@@ -1,4 +1,4 @@
-Creating post types with OmniBuilder is easy. All you need to do is to use and instantiate OmniBuilder\Custom_Post_Type class.
+Creating custom post types with OmniBuilder is easy. All you need to do in order to create one is to use and create a instance of OmniBuilder\Custom_Post_Type class which is provided by the OmniBuilder.
 
 	<?php
 
@@ -6,7 +6,7 @@ Creating post types with OmniBuilder is easy. All you need to do is to use and i
 
 	$project = new Custom_Post_Type( 'project' );
 
-You can also pass additional argumets supported by the WordPress API as a third parameter (second parameter will be used for meta boxes).
+You can also pass additional argumets supported by the WordPress API as a third parameter (second parameter is reserved for custom meta box(es) implementation).
 
 	use OmniBuilder\Custom_Post_Type;
 
@@ -14,7 +14,7 @@ You can also pass additional argumets supported by the WordPress API as a third 
 		'supports' => array( 'title', thumbnail' )
 	) );
 
-Feel free to create as many custom post types as you wish!
+You can create as many custom post types as you wish.
 
 	use OmniBuilder\Custom_Post_Type;
 
