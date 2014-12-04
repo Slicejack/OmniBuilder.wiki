@@ -6,8 +6,6 @@ Welcome to the OmniBuilder wiki!
 * [Custom Post Types](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Post-Types)
 * [Custom Meta Boxes](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Meta-Boxes)
 
-### Working examples
-
 ### Contribute
 
-* Creating new fields
+* Contribution guide
