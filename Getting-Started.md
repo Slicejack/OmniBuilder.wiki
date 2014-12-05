@@ -34,5 +34,6 @@ Now you are all set up and ready for custom post type creation.
 
 ### Further reading
 
-* [Creating custom post types with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Post-Types)
-* [Creating custom meta boxes with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Meta-Boxes)
+* [Registering Custom Post Types with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Post-Types)
+* [Registering Custom Taxonomies with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Taxonomies)
+* [Adding Meta Boxes with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Meta-Boxes)
