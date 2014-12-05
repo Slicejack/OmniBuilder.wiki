@@ -17,4 +17,4 @@ OmniBuilder enables you to register and manage your custom taxonomies more easel
 
 ### Further reading
 
-* [Adding meta boxes with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Meta-Boxes)
+* [Adding Meta Boxes with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Meta-Boxes)
