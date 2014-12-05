@@ -8,4 +8,4 @@ Welcome to the OmniBuilder wiki!
 
 ### Contribute
 
-* Contribution guide
+* [Contribution Guide](https://github.com/Slicejack/OmniBuilder/wiki/Contribution-Guide)
