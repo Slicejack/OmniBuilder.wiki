@@ -14,3 +14,7 @@ OmniBuilder enables you to register and manage your custom taxonomies more easel
 
 	$project = new Custom_Post_Type( 'project' );
 	$project_category = new Custom_Taxonomy( 'Project Category', $project );
+
+### Further reading
+
+* [Adding meta boxes with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Meta-Boxes)
