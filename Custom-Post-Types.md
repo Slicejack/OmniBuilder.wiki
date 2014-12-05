@@ -21,4 +21,5 @@ You can create as many custom post types as you wish.
 
 ### Further reading
 
-* [Creating custom meta boxes with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Meta-Boxes)
+* [Registering custom taxonomies with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Taxonomies)
+* [Adding meta boxes with OmniBuilder](https://github.com/Slicejack/OmniBuilder/wiki/Custom-Meta-Boxes)
